@@ -1,0 +1,29 @@
+# Obsidian workspace state (machine/user specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Cache and temporary data
+.obsidian/cache/
+.obsidian/graph.json
+
+# Community plugin data (optional)
+.obsidian/plugins/*/data.json
+
+# Ignore all installed plugins (optional)
+# Uncomment if each user manages plugins separately
+# .obsidian/plugins/
+
+# Ignore themes (optional)
+# .obsidian/themes/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# Log files
+*.log
