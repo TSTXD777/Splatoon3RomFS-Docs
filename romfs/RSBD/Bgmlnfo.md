@@ -17,14 +17,12 @@ This byml file contains the complete list of background music that play in game.
 \* Inside the Arrays, "Name" and "Data" column contain the exact same data.
 # Available Properties
 ## Artist
-#todo
-[Placeholder].
+TODO Insert Description for Artist
 
 **Data Options:**
 - `Default`
 ## BgmHash
-#todo
-[Placeholder].
+TODO Insert Description for BgmHash
 
 **Data Options:**
 - `Default`
@@ -39,14 +37,12 @@ Category in the Lobby Jukebox under which it will be shown.
 - `SideOrder`
 - `Other`
 ## JacketImage
-#todo
-[Placeholder].
+TODO Insert Description for JacketImage
 
 **Data Options:**
 - `Default`
 ## JukeboxAssetIndex
-#todo
-[Placeholder].
+TODO Insert Description for JukeboxAssetIndex
 
 **Data Options:**
 - `0`
@@ -61,14 +57,12 @@ Order number can be any decimal up to 3 decimal points.
 - `73.1`
 - `14.001`
 ## UnlockConditionHash
-#todo
-[Placeholder].
+TODO Insert Description for UnlockConditionHash
 
 **Data Options:**
 - `Default`
 ## UnlockConditionParam
-#todo
-[Placeholder].
+TODO Insert Description for UnlockConditionParam
 
 **Data Examples:**
 - null

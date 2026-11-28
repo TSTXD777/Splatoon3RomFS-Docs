@@ -22,8 +22,7 @@ Brief summary.
 | `StageIconS`      | String | Stage Name Identifier |                  |
 # Available Properties
 ## ClassName
-#todo 
-[Placeholder]
+TODO Insert Description for ClassName
 
 **Data Options:**
 - null

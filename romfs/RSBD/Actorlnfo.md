@@ -36,7 +36,6 @@ This byml file contains the complete list of assets/actors that are loaded in ga
 
 # Available Properties
 ## CalcPriority
-#Speculation
 The time at which the game loads the asset.
 
 **Data Options:**
@@ -45,7 +44,6 @@ The time at which the game loads the asset.
 - `After`
 - `Late`
 ## Category
-#Speculation
 Asset Category.
 
 **Data Options:**
@@ -77,61 +75,53 @@ Asset Category.
 - `MainWeapon`
 - `SpecialWeapon`
 ## ClassName
-#todo
-[Placeholder].
+TODO Insert Description for ClassName
 
 **Data Options:**
 - `SplActor`
 - `SplNpcPlayerActor`
 - `GameActor`
 ## Fmdb
-#todo
+TODO Extend Description for Fmdb
 The filepath to the model to load.
 
 **Data Options:**
 - `.fmdb` filepath
 ## InstanceHeapSize
-#todo
-[Placeholder].
+TODO Insert Description for InstanceHeapSize
 
 **Data Options:**
 - `Default`
 ## IsCalcNodePushBack
-#todo
-[Placeholder].
+TODO Insert Description for IsCalcNodePushBack
 
 **Data Options:**
 - `True`
 - `False`
 ## IsFarActor
-#todo
-[Placeholder].
+TODO Insert Description for IsFarActor
 
 **Data Options:**
 - `True`
 - `False`
 ## ModelAabbMax
-#todo
-[Placeholder].
+TODO Insert Description for ModelAabbMax
 
 **Data Options:**
 - `Default`
 ## ModelAabbMin
-#todo
-[Placeholder].
+TODO Insert Description for ModelAabbMin
 
 **Data Options:**
 - `Default`
 ## `__RowId`
-#todo
-[Placeholder].
+TODO Insert Description for `__RowId`
 
 **Data Options:**
 - `Default`
 # Optional/Conditional Properties
 ## Condition: `(Fmdb == null && anotherVar?)`
 ### IsNotTurnToActor 
-#Speculation
 This property only exists and it is set to true if `Fmdb` is empty and it doesn't return any Model.
 
 **Data Options:**
@@ -141,56 +131,47 @@ This property only exists and it is set to true if `Fmdb` is empty and it doesn'
 It is recommended not to change the default values.
 
 ### CalcRadius 
-#todo
-[Placeholder]
+TODO Insert Description for CalcRadius
 
 **Data Options:**
 - `-1`
 ### CalcRadiusDistanceType 
-#todo
-[Placeholder]
+TODO Insert Description for CalcRadiusDistanceType
 
 **Data Options:**
 - `EuclideanXZ`
 ### CreateRadiusOffset 
-#todo
-[Placeholder]
+TODO Insert Description for CreateRadiusOffset
 
 **Data Options:**
 - `0`
 ### DeleteRadiusOffset 
-#todo
-[Placeholder]
+TODO Insert Description for DeleteRadiusOffset
 
 **Data Options:**
 - `-1`
 ### DisplayRadius 
-#todo
-[Placeholder]
+TODO Insert Description for DisplayRadius
 
 **Data Options:**
 - `1000`
 ### DisplayRadiusDistanceType 
-#todo
-[Placeholder]
+TODO Insert Description for DisplayRadiusDistanceType
 
 **Data Options:**
 - `EuclideanXZ`
 ### LoadRadius 
-#todo
-[Placeholder]
+TODO Insert Description for LoadRadius
 
 **Data Options:**
 - `-1`
 ### LoadRadiusDistanceType 
-#todo
-[Placeholder]
+TODO Insert Description for LoadRadiusDistanceType
 
 **Data Options:**
 - `EuclideanXZ`
 ### UnloadRadiusOffset 
-#todo
-[Placeholder]
+TODO Insert Description for UnloadRadiusOffset
 
 **Data Options:**
 - `100`
