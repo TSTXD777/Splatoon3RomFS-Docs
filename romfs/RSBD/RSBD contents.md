@@ -22,7 +22,7 @@ All files here follow the schema `{filename}.Product.{GameVersionID}.rstbl.byml.
 	#todo
 - ### CanolaEffectSceneSetting
 	#todo
-- ### CoopEnemyInfo
+- ### [[CoopEnemyInfo]]
 	#todo
 - ### Coopltemlnfo
 	#todo
